@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Media
-description: "Music, podcast, video, and gallery from Dark Heart Labs — Jen the Dev, Transmissions, and the visual work."
+description: "Podcast, video, and gallery from Dark Heart Labs — Transmissions and the visual work."
 permalink: /media/
 ---
 {% assign spotify = site.data.site.spotify %}
@@ -12,22 +12,13 @@ permalink: /media/
   <header class="signal-header">
     <p class="page-eyebrow">Media</p>
     <h1 class="page-title">Media</h1>
-    <p class="career-intro">What Dark Heart Labs sounds and looks like — music, podcast, video, gallery. For the writing, there’s the <a href="{{ '/journal/' | relative_url }}">Journal</a>.</p>
+    <p class="career-intro">What Dark Heart Labs sounds and looks like — podcast, video, gallery. For the writing, there’s the <a href="{{ '/journal/' | relative_url }}">Journal</a>.</p>
   </header>
 
   <section class="media-block" aria-labelledby="media-gallery">
     <h2 id="media-gallery">Gallery</h2>
     <p>Design work and photography — the visual side of the lab, gathered in one place.</p>
     <p><a href="{{ '/media/gallery/' | relative_url }}">Open the gallery →</a></p>
-  </section>
-
-  <section class="media-block" aria-labelledby="media-music">
-    <h2 id="media-music">Music</h2>
-    <p>Dark electronic instrumentals, released as <strong>Jen the Dev</strong>. The album is <em>The Signal</em> (2026) — fourteen tracks of it.</p>
-    <div class="media-embed panel">
-      <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/{{ spotify.album_id }}?utm_source=generator&theme=0" width="100%" height="480" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="The Signal by Jen the Dev on Spotify"></iframe>
-    </div>
-    <p><a href="https://open.spotify.com/artist/{{ spotify.artist_id }}" target="_blank" rel="noreferrer">Jen the Dev on Spotify ↗</a> · <a href="{{ '/media/album/' | relative_url }}">Album page and tracklist →</a></p>
   </section>
 
   <section class="media-block" aria-labelledby="media-podcast">
