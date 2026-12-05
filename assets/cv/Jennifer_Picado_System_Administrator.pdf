@@ -1,0 +1,40 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> /Annots [6 0 R] >>
+endobj
+4 0 obj
+<< /Length 390 >>
+stream
+BT /F1 20 Tf 72 700 Td (This resume has moved.) Tj ET
+BT /F1 11 Tf 72 664 Td (The role-specific resumes were retired in 2026 and replaced) Tj ET
+BT /F1 11 Tf 72 648 Td (by a single current resume:) Tj ET
+BT /F1 11 Tf 72 616 Td (darkheartlabs.technology/assets/documents/DarkHeartLabs-Resume.pdf) Tj ET
+BT /F1 9 Tf 72 580 Td (Retired document: Jennifer_Picado_System_Administrator.pdf) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [70 612 470 630] /Border [0 0 0] /A << /S /URI /URI (https://darkheartlabs.technology/assets/documents/DarkHeartLabs-Resume.pdf) >> >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000698 00000 n 
+0000000768 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+955
+%%EOF
