@@ -32,6 +32,7 @@ tags:
 review_format: book-club
 redirect_from:
   - /r/the-blood-we-crave/
+  - /r/the-blood-we-crave-2/
 ---
 
 ## Hook & thesis
