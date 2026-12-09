@@ -37,7 +37,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-literary">
     <a class="shelf" href="{{ '/journal/reviews/#reviews-literary' | relative_url }}" aria-label="Literary and Classics — full shelf">
       <span class="shelf__covers">
-        {% for entry in literary limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in literary limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-literary">Literary &amp; Classics</h2>
@@ -57,7 +57,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-romance">
     <a class="shelf" href="{{ '/journal/reviews/#reviews-romance' | relative_url }}" aria-label="Dark Romance — full shelf">
       <span class="shelf__covers">
-        {% for entry in romance limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in romance limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-romance">Dark Romance</h2>
@@ -77,7 +77,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-genre">
     <a class="shelf" href="{{ '/journal/reviews/#reviews-genre' | relative_url }}" aria-label="Mystery, SFF and Horror — full shelf">
       <span class="shelf__covers">
-        {% for entry in genre limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in genre limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-genre">Mystery, SFF &amp; Horror</h2>
@@ -97,7 +97,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-juvenile">
     <a class="shelf" href="{{ '/journal/reviews/#reviews-juvenile' | relative_url }}" aria-label="Juvenile and YA — full shelf">
       <span class="shelf__covers">
-        {% for entry in juvenile limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in juvenile limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-juvenile">Juvenile &amp; YA</h2>
@@ -117,7 +117,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-films">
     <a class="shelf" href="{{ '/journal/films/' | relative_url }}" aria-label="Films — full collection">
       <span class="shelf__covers">
-        {% for entry in films limit: 10 %}{% assign poster_src = entry.poster %}{% if poster_src == nil and entry.source_readings.size > 0 %}{% assign first_source = site.readings | where: "slug", entry.source_readings.first | first %}{% if first_source and first_source.cover %}{% assign poster_src = first_source.cover %}{% endif %}{% endif %}{% if poster_src %}<img class="shelf__cover" src="{{ poster_src | relative_url }}" alt="" loading="lazy" width="200" height="300">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in films limit: 10 %}{% assign poster_src = entry.poster %}{% if poster_src == nil and entry.source_readings.size > 0 %}{% assign first_source = site.readings | where: "slug", entry.source_readings.first | first %}{% if first_source and first_source.cover %}{% assign poster_src = first_source.cover %}{% endif %}{% endif %}{% if poster_src %}<img class="shelf__cover" src="{{ poster_src | relative_url }}" alt="" loading="lazy" width="200" height="300">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-films">Films</h2>
@@ -137,7 +137,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-essays">
     <a class="shelf" href="{{ '/journal/essays/' | relative_url }}" aria-label="Essays — full collection">
       <span class="shelf__covers">
-        {% for entry in essays limit: 10 %}{% if entry.cover contains 'cover-' %}{% assign topic = entry.cover | split: 'cover-' | last | split: '.' | first %}{% case topic %}{% when 'systems' %}{% assign tint = '#342459' %}{% when 'code' %}{% assign tint = '#7a3590' %}{% when 'craft' %}{% assign tint = '#9f0a65' %}{% when 'language' %}{% assign tint = '#4a3566' %}{% when 'mentorship' %}{% assign tint = '#7a5c1e' %}{% when 'mind' %}{% assign tint = '#5c2a72' %}{% else %}{% assign tint = '#221538' %}{% endcase %}<span class="shelf__cover shelf__cover--topic" style="--spine: {{ tint }}"><span class="shelf__topic">{{ topic | capitalize }}</span><span class="shelf__cover-title">{{ entry.title | escape }}</span></span>{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in essays limit: 10 %}{% if entry.cover contains 'cover-' %}{% assign topic = entry.cover | split: 'cover-' | last | split: '.' | first %}{% case topic %}{% when 'systems' %}{% assign tint = '#482c6a' %}{% when 'code' %}{% assign tint = '#7b2d8b' %}{% when 'craft' %}{% assign tint = '#421f2d' %}{% when 'language' %}{% assign tint = '#4a3566' %}{% when 'mentorship' %}{% assign tint = '#7a5c1e' %}{% when 'mind' %}{% assign tint = '#5c2a72' %}{% else %}{% assign tint = '#221538' %}{% endcase %}<span class="shelf__cover shelf__cover--topic" style="--spine: {{ tint }}"><span class="shelf__topic">{{ topic | capitalize }}</span><span class="shelf__cover-title">{{ entry.title | escape }}</span></span>{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-essays">Essays</h2>
@@ -157,7 +157,7 @@ permalink: /journal/
   <section class="shelf-section" aria-labelledby="shelf-poetry">
     <a class="shelf" href="{{ '/journal/poetry/' | relative_url }}" aria-label="Poetry — full collection">
       <span class="shelf__covers">
-        {% for entry in verse limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7a3590', '#9f0a65', '#342459', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
+        {% for entry in verse limit: 10 %}{% if entry.cover %}<img class="shelf__cover" src="{{ entry.cover | relative_url }}" alt="" loading="lazy" width="120" height="180">{% else %}<span class="shelf__cover shelf__cover--blank" style="--spine: {% cycle 'shelfcolors': '#7b2d8b', '#421f2d', '#482c6a', '#5c2a72' %}"><span>{{ entry.title | escape }}</span></span>{% endif %}{% endfor %}
       </span>
       <span class="shelf__plank"></span>
       <h2 class="shelf__plate" id="shelf-poetry">Poetry</h2>

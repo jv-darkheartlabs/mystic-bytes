@@ -8,15 +8,17 @@ $container-width: 1200px !default;
 $measure-narrow:  42rem !default;
 $grid-gutter:     20px !default;
 
-// Cosmic palette (approved Nov 17, 2026)
+// Cosmic palette (approved Nov 17, 2026; re-ruled colour by colour Dec 9, 2026
+// against the Instagram assets and the designed logo — Line, Nebula, and the
+// accent and gold slots changed; see the Canva palette design DAHdQiiXhgo)
 $void:               #0a0612;
 $surface:            #221538;
-$line:               #342459;
-$nebula:             #7a3590;
+$line:               #482c6a;
+$nebula:             #7b2d8b;
 $bright-violet:      #9d61ba;
 $bright-violet-card: #a771c1; // AA on Surface (4.69:1) — links inside cards
 $violet-pale:        #b688cb;
-$shrine:             #9f0a65; // fill/glow only on dark — 2.58:1 as text on Void
+$logo-plum:          #421f2d; // Logo Plum — fill/glow only on dark — 1.40:1 as text on Void
 $heart-red:          #ff1c1c;
 $bone-gold:          #eacd9a;
 $pale:               #ece6f4;
@@ -27,7 +29,7 @@ $light-bg:      #ece6f4;
 $light-surface: #f7f3fb;
 $light-line:    #c9bcd8;
 $light-muted:   #685f79; // 4.91:1 on Pale bone
-$light-link:    #7a3590; // Nebula — 6.28:1 on Pale bone
+$light-link:    #7b2d8b; // Nebula — 6.64:1 on Pale bone
 
 // Legacy color mapping (retired cyberpunk theme -> cosmic palette)
 $bg-primary:    $void;
@@ -55,7 +57,7 @@ $text-highlight: $bright-violet;
 $badge-green:  #10b981;
 $badge-blue:   $bright-violet;
 $badge-orange: $heart-red;
-$badge-purple: $shrine;
+$badge-purple: $logo-plum;
 
 // Font stacks — serif headings, sans body, mono for code only
 $font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif !default;
@@ -105,7 +107,7 @@ $shadow-sm:   0 1px 2px 0 rgba(0, 0, 0, 0.3);
 $shadow-md:   0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
 $shadow-lg:   0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
 $shadow-glow: 0 0 20px rgba(157, 97, 186, 0.3);
-$shadow-cyan: 0 0 20px rgba(159, 10, 101, 0.3);
+$shadow-plum: 0 0 20px rgba(66, 31, 45, 0.3);
 
 // Breakpoints
 $breakpoint-sm:   640px;
