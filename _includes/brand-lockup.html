@@ -1,16 +1,10 @@
 <span class="site-brand__lockup{% if include.variant %} site-brand__lockup--{{ include.variant }}{% endif %}">
-  <span class="site-brand__row">
-    <img
-      class="site-brand__emblem"
-      src="{{ site.data.site.icon | relative_url }}"
-      alt=""
-      width="1000"
-      height="1000"
-      decoding="async"
-    >
-    <span class="site-brand__copy">
-      <span class="site-brand__name">{{ site.data.site.brand_name }}</span>
-      <span class="site-brand__tagline">{{ site.data.site.brand_tagline }}</span>
-    </span>
-  </span>
+  <img
+    class="site-brand__logo"
+    src="{{ site.data.site.logo | relative_url }}"
+    alt="{{ site.data.site.logo_alt }}"
+    width="2112"
+    height="1152"
+    decoding="async"
+  >
 </span>

@@ -313,6 +313,17 @@
   }
 }
 
+.site-brand__logo {
+  display: block;
+  height: 3.25rem;
+  width: auto;
+  max-width: 100%;
+
+  @media (min-width: 768px) {
+    height: 3.875rem;
+  }
+}
+
 .site-brand__copy {
   display: flex;
   flex-direction: column;
@@ -372,6 +383,10 @@
 .site-brand__lockup--footer {
   .site-brand__emblem {
     width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .site-brand__logo {
     height: 2.75rem;
   }
 
