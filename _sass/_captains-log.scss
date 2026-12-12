@@ -318,6 +318,8 @@
   height: 3.25rem;
   width: auto;
   max-width: 100%;
+  // Sea glow — the house halo (Dec 12, 2026)
+  filter: drop-shadow(0 0 14px rgba(46, 90, 117, 0.55));
 
   @media (min-width: 768px) {
     height: 3.875rem;

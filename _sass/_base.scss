@@ -126,12 +126,12 @@ li {
 
 // Selection
 ::selection {
-  background: rgba(167, 139, 250, 0.3);
-  color: $text-primary;
+  background: $heart-red; // Heart ruby ground (Dec 12, 2026)
+  color: $text-primary; // Foam text
 }
 
 ::-moz-selection {
-  background: rgba(167, 139, 250, 0.3);
+  background: $heart-red;
   color: $text-primary;
 }
 

@@ -109,8 +109,8 @@ body {
 }
 
 ::selection {
-  background: color-mix(in oklab, var(--red) 35%, transparent);
-  color: var(--foreground);
+  background: var(--red); // Heart ruby ground (Dec 12, 2026)
+  color: var(--foreground); // Foam text
 }
 
 a {
