@@ -11,18 +11,22 @@ $grid-gutter:     20px !default;
 // Cosmic palette (approved Nov 17, 2026; re-ruled colour by colour Dec 9, 2026
 // against the Instagram assets and the designed logo — Line, Nebula, and the
 // accent and gold slots changed; see the Canva palette design DAHdQiiXhgo)
-$void:               #0a0612;
-$surface:            #221538;
-$line:               #482c6a;
+$void:               #051019; // Foundation — nautical Void (Dec 10; palette rebuild Dec 12, 2026)
+$surface:            #1a1d44; // Raven indigo — palette rebuild Dec 12, 2026
+$line:               #2e5a75; // Channel line — Dec 10, kept Dec 12, 2026
 $nebula:             #7b2d8b;
 $bright-violet:      #9d61ba;
 $bright-violet-card: #a771c1; // AA on Surface (4.69:1) — links inside cards
 $violet-pale:        #b688cb;
-$logo-plum:          #421f2d; // Logo Plum — fill/glow only on dark — 1.40:1 as text on Void
-$heart-red:          #ff1c1c;
-$bone-gold:          #eacd9a;
-$pale:               #ece6f4;
-$muted:              #9a8fb0;
+$plum-shadow:        #372352; // Plum shadow — deep accent/glow base (palette rebuild Dec 12, 2026; replaces Logo Plum #421f2d)
+$logo-plum:          $plum-shadow; // legacy alias
+$heart-red:          #c72951; // Heart ruby — palette rebuild Dec 12, 2026 (was #ff1c1c)
+$bone-gold:          #ffd97a; // Link gold — links + focus ring (typography pass; kept Dec 12, 2026). Imagery/watermark bone gold stays #eacd9a in files.
+$brass:              #c59a71; // Brass — the nautical lettering's gold (Dec 12, 2026)
+$rose-whisper:       #b04a82; // Rose whisper — washes/soft badges (Dec 12, 2026)
+$banner-tint:        #d9e8e2; // Foam tint — the pale banner wash (Dec 12, 2026)
+$pale:               #e8f0ee; // Signal — Foam (Dec 10, kept Dec 12, 2026)
+$muted:              #93a7bd; // Step-down — Sea grey (Dec 12, 2026)
 
 // Light theme derivations (WCAG AA checked Nov 18, 2026)
 $light-bg:      #ece6f4;
@@ -106,8 +110,8 @@ $transition-slow:   500ms cubic-bezier(0.4, 0, 0.2, 1);
 $shadow-sm:   0 1px 2px 0 rgba(0, 0, 0, 0.3);
 $shadow-md:   0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
 $shadow-lg:   0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
-$shadow-glow: 0 0 20px rgba(157, 97, 186, 0.3);
-$shadow-plum: 0 0 20px rgba(66, 31, 45, 0.3);
+$shadow-glow: 0 0 20px rgba(46, 90, 117, 0.35); // Sea glow (Dec 12, 2026)
+$shadow-plum: 0 0 20px rgba(55, 35, 82, 0.3);
 
 // Breakpoints
 $breakpoint-sm:   640px;

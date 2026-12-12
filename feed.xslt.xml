@@ -14,7 +14,7 @@
             margin: 0;
             font-family: "Fira Sans", system-ui, sans-serif;
             background: #0a0014;
-            color: #eceaf2;
+            color: #e8f0ee;
             line-height: 1.6;
           }
           .wrap { max-width: 48rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
@@ -28,7 +28,7 @@
             margin-bottom: 1rem;
           }
           article h2 { margin: 0 0 0.35rem; font-size: 1.125rem; }
-          article h2 a { color: #eceaf2; text-decoration: none; }
+          article h2 a { color: #e8f0ee; text-decoration: none; }
           article h2 a:hover { color: #ff1744; }
           .date { font-family: "Fira Code", monospace; font-size: 0.6875rem; color: #9a8aad; margin-bottom: 0.75rem; }
           .summary { color: #c8bfd8; font-size: 0.9375rem; }

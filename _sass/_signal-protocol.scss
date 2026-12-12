@@ -5,31 +5,31 @@
   --radius: 0.125rem;
 
   // Base surfaces (unchanged)
-  --ink: #0a0014;
-  --panel: #120024;
-  --plum: #1a0830;
-  --plum-deep: #120024;
-  --bone: #e8d9c0;
+  --ink: #051019; // Foundation (palette rebuild Dec 12, 2026)
+  --panel: #1a1d44; // Raven indigo surface (Dec 12, 2026)
+  --plum: #372352; // Plum shadow (Dec 12, 2026)
+  --plum-deep: #1a1d44; // Raven indigo (Dec 12, 2026)
+  --bone: #e8f0ee; // Foam (Dec 12, 2026)
   --grey-ash: #6b5a80;
 
   // Phase 3 canonical accents
-  --red: #ff1744;
+  --red: #c72951; // Heart ruby (Dec 12, 2026)
   --signal-red: var(--red);
-  --violet: #b47aff;
+  --violet: #9d61ba; // Bright (Dec 12, 2026)
   --silver: #a8b2c1;
-  --status: #c86bff;
+  --status: #9d61ba; // Bright (Dec 12, 2026)
   --pink: #ff2bd6; // demoted — legacy only
 
   // Legacy aliases — pink demoted to red sitewide
-  --rose: var(--red);
+  --rose: #b04a82; // Rose whisper (Dec 12, 2026)
   --amber: var(--red);
   --teal: var(--violet);
   --bio-green: var(--status);
 
   --background: var(--ink);
-  --foreground: #eceaf2;
-  --muted-foreground: #9a8aad;
-  --border: #3a1060;
+  --foreground: #e8f0ee; // Foam (Dec 12, 2026)
+  --muted-foreground: #93a7bd; // Sea grey step-down (Dec 12, 2026)
+  --border: #2e5a75; // Channel line (Dec 12, 2026)
 
   --font-mono: "Fira Code", ui-monospace, monospace;
   --font-sans: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
@@ -42,8 +42,8 @@
   --gradient-bloom-teal: radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--violet) 28%, transparent) 0%, transparent 70%);
   --gradient-bloom-amber: radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--red) 20%, transparent) 0%, transparent 70%);
 
-  --glow-red: 0 0 24px rgba(255, 23, 68, 0.35);
-  --glow-violet: 0 0 22px rgba(180, 122, 255, 0.32);
+  --glow-red: 0 0 24px rgba(199, 41, 81, 0.35); // ruby glow (Dec 12, 2026)
+  --glow-violet: 0 0 22px rgba(46, 90, 117, 0.4); // Sea glow value — house glow re-ruled Dec 12, 2026 (name kept for legacy usages)
   --glow-pink: var(--glow-red);
   --shadow-glow: var(--glow-violet);
   --header-height: 6.5rem;
@@ -53,7 +53,7 @@
   --family-power: var(--violet);
   --family-gothic: var(--silver);
   --family-bond: var(--status);
-  --family-edge: #d966ff;
+  --family-edge: #9d61ba; // Bright (Dec 12, 2026)
   --family-canon: var(--silver);
   --family-genre: var(--violet);
   --family-juvenile: var(--status);

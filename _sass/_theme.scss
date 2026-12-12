@@ -14,14 +14,14 @@
   --line: #{$line};
   --text: #{$pale};
   --muted: #{$muted};
-  --link: #{$bright-violet};
-  --link-card: #{$bright-violet-card};
+  --link: #{$bone-gold};
+  --link-card: #{$bone-gold};
   --tagline: #{$bone-gold};
   --gold: #{$bone-gold};
-  --accent: #{$logo-plum};
+  --accent: #{$plum-shadow};
   --red: #{$heart-red};
-  --on-red: #{$void};
-  --focus: #{$bright-violet};
+  --on-red: #{$pale}; // Foam text on Heart ruby (Dec 12, 2026)
+  --focus: #{$bone-gold}; // bright gold ring (Dec 12, 2026)
 }
 
 body {
@@ -86,6 +86,8 @@ a:focus {
 .home-hero {
   padding: 2.618rem;
   margin-bottom: 2.618rem;
+  // Signature sea-dusk gradient — heroes and banners (Dec 12, 2026)
+  background: linear-gradient(180deg, #372352 0%, #1a1d44 40%, #051019 75%, #14263b 100%);
 }
 
 .home-hero__title {
