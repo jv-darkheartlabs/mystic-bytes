@@ -1,4 +1,5 @@
 <span class="site-brand__lockup{% if include.variant %} site-brand__lockup--{{ include.variant }}{% endif %}">
+  {% if include.variant == 'footer' %}
   <img
     class="site-brand__logo"
     src="{{ site.data.site.logo | relative_url }}"
@@ -7,4 +8,7 @@
     height="1136"
     decoding="async"
   >
+  {% else %}
+  <span class="site-brand__headline">Documentation for the living, <span class="site-brand__headline-accent">literature for the haunted.</span></span>
+  {% endif %}
 </span>
